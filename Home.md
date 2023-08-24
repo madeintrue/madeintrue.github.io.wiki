@@ -11,4 +11,5 @@ col3=#{col3,jdbcType=DOUBLE}        // DECIMAL(10,2)
 col4=#{col4,jdbcType=LONGVARCHAR}   // TEXT  
 ```
 
+
 ***
