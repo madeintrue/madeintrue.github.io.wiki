@@ -1,6 +1,6 @@
 Welcome to the madeintrue.github.io wiki!
 
-### mybatis : jdbcType  
+### mybatis : jdbcType  - mariaDB
 `col1=#{col1,jdbcType=VARCHAR}       // VARCHAR  `  
 
 `col2=#{col2,jdbcType=INTEGER}       // DECIMAL(10,0)  `  
