@@ -17,5 +17,7 @@ col4=#{col4,jdbcType=LONGVARCHAR}   // TEXT
 
 * [mariaDB(mySql) ‐ date, time function](/madeintrue/madeintrue.github.io/wiki/mariaDB(mySql)-%E2%80%90-date,-time-function)
 
+* [프로젝트 매니저를 위한 방법론「FAQ 18선」](/madeintrue/madeintrue.github.io/wiki/프로젝트-매니저를-위한-방법론「FAQ-18선)
+
 
 
