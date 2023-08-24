@@ -13,3 +13,6 @@ col4=#{col4,jdbcType=LONGVARCHAR}   // TEXT
 
 
 ***
+
+https://github.com/madeintrue/madeintrue.github.io/wiki/-25%EA%B0%80%EC%A7%80-SQL%EC%9E%91%EC%84%B1%EB%B2%95-
+
