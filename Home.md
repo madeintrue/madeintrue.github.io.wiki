@@ -1,5 +1,8 @@
 Welcome to the madeintrue.github.io wiki!
 
+
+***
+
 ### mybatis : jdbcType  - mariaDB
 `col1=#{col1,jdbcType=VARCHAR}       // VARCHAR  `  
 
@@ -9,3 +12,5 @@ Welcome to the madeintrue.github.io wiki!
 
 `col4=#{col4,jdbcType=LONGVARCHAR}   // TEXT `   
 
+
+***
